@@ -1,0 +1,4 @@
+﻿  UnitTest1.cpp
+C:\Users\User\source\repos\UnitTest1\UnitTest1.cpp(3,10): error C1083: Cannot open include file: '../Project7/Source.cpp': No such file or directory
+  (compiling source file '/UnitTest1.cpp')
+  
